@@ -53,7 +53,7 @@
    - Train/test split
    - Cross-Validation
 
-![Train_test_Flow.png](../blob/master/Train_test_Flow.png)
+![Train_test_Flow.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/Train_test_Flow.png)
 
 
 #### Train/test split
