@@ -4,7 +4,7 @@
 * **The primary aim is to allow the computers learn automatically without human intervention or assistance and adjust actions accordingly.**
 
 
-![]("http://scikit-learn.org/stable/_static/ml_map.png")
+![](http://scikit-learn.org/stable/_static/ml_map.png)
 Some Machine Learning Methods
 Machine learning algorithms are often categorized as supervised or unsupervised.
 
