@@ -102,20 +102,20 @@ https://www.saedsayad.com/model_evaluation_c.htm
     - Recall Score
     - F1 Score
     - Support
-        - ConfusionMatrix
+    - ConfusionMatrix
 
 
 
-![confusion.jpg](confusion.jpg)
+![confusion.jpg](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/confusion.jpg)
    
- ![accuracy.png](accuracy.png)     
+ ![accuracy.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/accuracy.png)     
  
  ---
- ![precision.png](precision.png)
+ ![precision.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/precision.png)
 
- ![recall.png](recall.png)
+ ![recall.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/recall.png)
 
- ![f1.png](f1.png)
+ ![f1.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/f1.png)
 
 
 
@@ -161,4 +161,4 @@ The standardized residual plot is a useful visualization tool in order to show t
 
 ## Which ML Algo is to choose in which condition?
 
-![machine-learning-cheet-sheet.png](machine-learning-cheet-sheet.png)
+![machine-learning-cheet-sheet.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/machine-learning-cheet-sheet.png)
