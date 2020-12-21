@@ -85,7 +85,7 @@
 * Once you are confident about your final model, measure its performance on the test set to estimate the generalization error.
 
 
-## Model Evaluation - Classification
+## Model Performance Evaluation - Classification
 https://www.saedsayad.com/model_evaluation_c.htm
 
 
@@ -126,7 +126,7 @@ https://www.saedsayad.com/model_evaluation_c.htm
 #### 6) Area Under the Curve (AUC)
 ---
 
-## Model Evaluation - Regression
+## Model Performance Evaluation - Regression
 
 
 #### 1) Root Mean Squared Error		
@@ -159,6 +159,4 @@ The standardized residual plot is a useful visualization tool in order to show t
 
 ---
 
-## Which ML Algo is to choose in which condition?
 
-![machine-learning-cheet-sheet.png](https://github.com/iAmKankan/MachineLearning_With_Python/blob/master/machine-learning-cheet-sheet.png)
