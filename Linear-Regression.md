@@ -9,4 +9,8 @@ Where -
 1) data will be free from outliers.
 2) data should not having null values for all features.
 3) outcomes will be in linear relationship with all features.
-4) there will be no co-linearity
+4) there will be no collinearity
+
+### Collinearity
+#### High Collinearity between features is a scenario when output features/variables are/is dependent on two different features. This Multicollinearity effects on the model performance coz we are doing reputative things. 
+#### Solving Multicollinearity problem:
