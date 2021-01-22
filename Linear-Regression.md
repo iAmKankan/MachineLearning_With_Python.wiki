@@ -10,7 +10,12 @@ Where -
 2) data should not having null values for all features.
 3) outcomes will be in linear relationship with all features.
 4) there will be no collinearity
-
+---
 ### Collinearity
 #### High Collinearity between features is a scenario when output features/variables are/is dependent on two different features. This Multicollinearity effects on the model performance coz we are doing reputative things. 
+
 #### Solving Multicollinearity problem:
+
+1. **Dataset with less number of features-**  Programmatically find which feature is more than 90% correlated and drop the feature. 
+*  **High number of features-**
+---
