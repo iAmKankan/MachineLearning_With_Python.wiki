@@ -16,6 +16,6 @@ Where -
 
 #### Solving Multicollinearity problem:
 
-1. **Dataset with less number of features-**  Programmatically find which feature is more than 90% correlated and drop the feature. 
+*  **Dataset with less number of features-**  Programmatically find which feature is more than 90% correlated and drop the feature. 
 *  **High number of features-**
 ---
