@@ -11,11 +11,13 @@ Where -
 3) outcomes will be in linear relationship with all features.
 4) there will be no collinearity
 ---
+### why not Outliers
+* Suppose we have made a model and the testing data contains outliers then the best fit line are not in the place where it supposed to be, So we need to re allocate the best fit line in order to get a optimum result. 
 ### Collinearity
 #### High Collinearity between features is a scenario when output features/variables are/is dependent on two different features. This Multicollinearity effects on the model performance coz we are doing reputative things. 
 
 #### Solving Multicollinearity problem:
 
-*  **Dataset with less number of features-**  Programmatically find which feature is more than 90% correlated and drop the feature. 
-*  **High number of features-**
+*  **Dataset with less number of features-**  Programmatically make a correlation hit map - find which features more than 90% correlated and drop the features. Drawback is loss of information.
+*  **High number of features-** Ridge and lasso Regression
 ---
