@@ -19,5 +19,5 @@ Where -
 #### Solving Multicollinearity problem:
 
 *  **Dataset with less number of features-**  Programmatically make a correlation hit map - find which features more than 90% correlated and drop the features. Drawback is loss of information.
-*  **High number of features-** Ridge and lasso Regression
+*  **Dataset with high number of features-** Ridge and lasso Regression
 ---
