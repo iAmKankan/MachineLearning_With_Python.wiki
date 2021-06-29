@@ -7,8 +7,7 @@
 * Regression is of 2 type
     * Simple Linear Regression 
     * Multivariate Linear Regression
-    
-    ```
+
     
 * **Simple Linear Regression** 
 <img src="https://latex.codecogs.com/svg.image?Y=a&plus;bX" title="Y=a+bX" />
